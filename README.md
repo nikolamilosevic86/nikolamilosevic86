@@ -10,6 +10,10 @@ I am quite passinate about open source and my focus is on natural language proce
 
 My latest Open Source project is [VerifAI](https://verifai-project.com/), for which you can check Github at https://github.com/nikolamilosevic86/verifAI
 
+# My contributions
+
+Contributed to the number of GitHub projects, including [better-chatbot](https://github.com/cgoinglove/better-chatbot), several [Dify](https://github.com/langgenius/dify) plugins, such as [Neo4j](https://github.com/neo4j-contrib/dify_neo4j) or [ElasticSearch](https://github.com/quicksandznzn/dify-plugin-elasticsearch).
+
 
 # My Publications
 
