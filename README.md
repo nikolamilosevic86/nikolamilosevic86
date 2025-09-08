@@ -32,7 +32,6 @@ You can connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevi
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikolamilosevic86&show_icons=true&layout=donut)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=nikolamilosevic86&theme=transparent)
 
 
 
