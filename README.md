@@ -22,13 +22,17 @@ I have quite a mixed background:
 
 I work at Bayer in Berlin, and I have an affiliation with the Institute for Artificial Intelligence Research and Development of Serbia.
 
+I currently work in Bayer A.G. as a **Machine Learning Expert for Agentic AI**. 
+
 I used to be, for years, OWASP (Open Web Application Security Project) leader for local chapters in Serbia and Manchester, as well as of the OWASP Seraphimdroid project.
 
 I am quite passionate about open source and my focus is on natural language processing (NLP), machine learning and lately a bit more on generative AI.
 
-## 🚀 Latest open source project
+## 🚀 Latest open source projects
 
-[**VerifAI**](https://verifai-project.com/) — check it on GitHub: https://github.com/nikolamilosevic86/verifAI
+- [**FinAnalyzer2**](https://github.com/nikolamilosevic86/FinAnalyzer2) — financial analysis of the stocks
+- [**OmniLounge**](https://github.com/nikolamilosevic86/OmniLounge) — a space where people can virtually interact, learn and share
+- [**VerifAI**](https://verifai-project.com/) — check it on GitHub: https://github.com/nikolamilosevic86/verifAI
 
 ## 🤝 My contributions
 
