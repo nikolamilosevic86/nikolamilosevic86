@@ -25,7 +25,7 @@ I am a computer scientist working at the intersection of **natural language proc
 | 💼 **Now** | Machine Learning Expert for Agentic AI at **Bayer**, Berlin |
 | 🏛️ **Affiliation** | Institute for Artificial Intelligence Research and Development of Serbia |
 | 🎓 **Education** | PhD in Computer Science, University of Manchester · Undergraduate and master studies at the University of Belgrade, Faculty of Electrical Engineering |
-| 🧑‍🏫 **Teaching** | Master courses on Information Security and on Malware Analysis and Reverse Engineering at the University of Salford |
+| 🧑‍🏫 **Teaching** | Master courses on Information Security and on Malware Analysis and Reverse Engineering at the University of Salford. I was also a teaching assistant on the following courses at the University of Manchester, School of Computer Science (2014-2018): Distributed Systems, Natural Language Systems, Data Engineering, Data Modelling on the Web, Operating Systems, Fundamentals of Databases |
 | 🛡️ **Community** | Former leader of the OWASP (Open Web Application Security Project) chapters in Serbia and Manchester, and of the OWASP Seraphimdroid project |
 | 🔬 **Research interests** | Agentic AI · Natural language processing · Machine learning · Computer security · Malware |
 
