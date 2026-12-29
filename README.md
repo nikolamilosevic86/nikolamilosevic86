@@ -20,13 +20,15 @@ I have quite a mixed background:
 - 🇬🇧 Did my PhD in computer science at the University of Manchester, UK, and lived there for 6 years (including 2 post-docs, and teaching master courses on Information Security and Malware analysis and Reverse engineering at the University of Salford)
 - 🇩🇪 Now live in Berlin, Germany, for the last 7 years
 
-I work at Bayer in Berlin, and I have an affiliation with the Institute for Artificial Intelligence Research and Development of Serbia.
+I currently work at Bayer in Berlin as a **Machine Learning Expert for Agentic AI**, and I have an affiliation with the Institute for Artificial Intelligence Research and Development of Serbia.
 
-I currently work in Bayer A.G. as a **Machine Learning Expert for Agentic AI**. 
+👨‍👧‍👦 Outside of work, I am a proud father of 2 wonderful kids.
 
 I used to be, for years, OWASP (Open Web Application Security Project) leader for local chapters in Serbia and Manchester, as well as of the OWASP Seraphimdroid project.
 
 I am quite passionate about open source and my focus is on natural language processing (NLP), machine learning and lately a bit more on generative AI.
+
+**Research interests:** Agentic AI · Natural language processing · Machine learning · Computer security · Malware
 
 ## 🚀 Latest open source projects
 
@@ -45,7 +47,7 @@ Contributed to a number of GitHub projects, including [better-chatbot](https://g
 
 ## 🌐 Social networks
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevic1986/) or [X.com](https://x.com/text_miner).
+Visit my website [inspiratron.org](http://www.inspiratron.org) or connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevic1986/) or [X.com](https://x.com/text_miner).
 
 ## 📊 My statistics
 
