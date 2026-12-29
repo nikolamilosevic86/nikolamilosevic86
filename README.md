@@ -13,7 +13,7 @@
 
 Hello, I am Nikola.
 
-I have quite a mixed background:
+I am a computer scientists, interested in AI, Machine learning and cybersecurity, with the following background:
 
 - 🇸🇰 Born in Bratislava, Slovakia
 - 🇷🇸 Lived in Belgrade, Serbia, where I finished undergraduate and master studies at the University of Belgrade, Faculty of Electrical Engineering
@@ -34,7 +34,7 @@ I am quite passionate about open source and my focus is on natural language proc
 
 - [**FinAnalyzer2**](https://github.com/nikolamilosevic86/FinAnalyzer2) — financial analysis of the stocks
 - [**OmniLounge**](https://github.com/nikolamilosevic86/OmniLounge) — a space where people can virtually interact, learn and share
-- [**VerifAI**](https://verifai-project.com/) — check it on GitHub: https://github.com/nikolamilosevic86/verifAI
+- [**VerifAI**](https://github.com/nikolamilosevic86/verifAI) — Question answering bot funed for health-care data (Pubmed)
 
 ## 🤝 My contributions
 
@@ -61,9 +61,6 @@ Top 10 most cited papers according to Google Scholar (as of December 2026). Each
 | 9 | [**Stemmer for Serbian language**](https://arxiv.org/abs/1209.4471)<br><sub>N Milosevic</sub> | — | 2012 | 32 |
 | 10 | [**Disentangling the structure of tables in scientific literature**](https://doi.org/10.1007/978-3-319-41754-7_14)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Conference on Applications of Natural Language to Information … | 2016 | 29 |
 
-## 🌐 Social networks
-
-Visit my website [inspiratron.org](http://www.inspiratron.org) or connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevic1986/) or [X.com](https://x.com/text_miner).
 
 ## 📊 My statistics
 
