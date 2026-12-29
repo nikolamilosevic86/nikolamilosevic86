@@ -1,85 +1,106 @@
-# Nikola Milosevic
+<h1 align="center">Nikola Milosevic</h1>
 
-Hello, I am Nikola. 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikolamilosevic1986/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/text_miner"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X.com"></a>
+  <a href="https://scholar.google.com/citations?user=VvZWeIsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://datawarrior.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
-I have quite mixed backround - I was born in Bratislava, Slovakia, lived in Belgrade Serbia, where I finished undergraduate and master studies at the University of Belgrade, Faculty of Electrical Engineering, than I did my PhD in computer science at the University of Manchester in UK, and lived there for 6 years (including 2 post-docs, and teaching master courses on Information Security and Malware analysis and Reverse engineering at the University of Salford), and now I live in Berlin, Germany for last 5 years. I work at Bayer in Berlin, and I have affiliation with the Institute for Artificial Intelligence Research and Development of Serbia. 
+---
 
-I used to be for years OWASP (Open Web Application Security Project) leader for local chapters in Serbia and Manchester, as well as OWASP Seraphimdroid project. 
+## 👋 About me
 
-I am quite passinate about open source and my focus is on natural language processing (NLP), machine learning and lately a bit more on generative AI.  
+Hello, I am Nikola.
 
-My latest Open Source project is [VerifAI](https://verifai-project.com/), for which you can check Github at https://github.com/nikolamilosevic86/verifAI
+I have quite a mixed background:
 
-# My contributions
+- 🇸🇰 Born in Bratislava, Slovakia
+- 🇷🇸 Lived in Belgrade, Serbia, where I finished undergraduate and master studies at the University of Belgrade, Faculty of Electrical Engineering
+- 🇬🇧 Did my PhD in computer science at the University of Manchester, UK, and lived there for 6 years (including 2 post-docs, and teaching master courses on Information Security and Malware analysis and Reverse engineering at the University of Salford)
+- 🇩🇪 Now live in Berlin, Germany, for the last 7 years
 
-Contributed to the number of GitHub projects, including [better-chatbot](https://github.com/cgoinglove/better-chatbot), several [Dify](https://github.com/langgenius/dify) plugins, such as [Neo4j](https://github.com/neo4j-contrib/dify_neo4j) or [ElasticSearch](https://github.com/quicksandznzn/dify-plugin-elasticsearch).
+I work at Bayer in Berlin, and I have an affiliation with the Institute for Artificial Intelligence Research and Development of Serbia.
 
+I used to be, for years, OWASP (Open Web Application Security Project) leader for local chapters in Serbia and Manchester, as well as of the OWASP Seraphimdroid project.
 
-# My Publications
+I am quite passionate about open source and my focus is on natural language processing (NLP), machine learning and lately a bit more on generative AI.
 
-You can find my complete list of publications on [Google Scholar](https://scholar.google.com/citations?user=VvZWeIsAAAAJ&hl=en).
+## 🚀 Latest open source project
 
-You can also check my articles on [Medium](https://datawarrior.medium.com/).
+[**VerifAI**](https://verifai-project.com/) — check it on GitHub: https://github.com/nikolamilosevic86/verifAI
 
-# Social networks
+## 🤝 My contributions
 
-You can connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevic1986/) or [X.com](https://x.com/text_miner). 
+Contributed to a number of GitHub projects, including [better-chatbot](https://github.com/cgoinglove/better-chatbot), and several [Dify](https://github.com/langgenius/dify) plugins, such as [Neo4j](https://github.com/neo4j-contrib/dify_neo4j) or [ElasticSearch](https://github.com/quicksandznzn/dify-plugin-elasticsearch).
 
-# My Statistics
+## 📚 My publications
 
+- Complete list of publications on [Google Scholar](https://scholar.google.com/citations?user=VvZWeIsAAAAJ&hl=en)
+- Articles on [Medium](https://datawarrior.medium.com/)
 
-![Nikola's GitHub stats](https://github-readme-stats.vercel.app/api?username=nikolamilosevic86&show_icons=true&rank_icon=percentile)
+## 🌐 Social networks
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikolamilosevic86&show_icons=true&layout=donut)
+Connect with me on [LinkedIn](https://www.linkedin.com/in/nikolamilosevic1986/) or [X.com](https://x.com/text_miner).
 
+## 📊 My statistics
 
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikolamilosevic86&theme=default" alt="Profile details" />
+</p>
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikolamilosevic86&theme=default" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nikolamilosevic86&theme=default" alt="Top languages by commit" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikolamilosevic86&theme=default" alt="Top languages by repo" />
+</p>
 
+<p align="center">
+  <img src="https://vbr.nathanchung.dev/badge?page_id=nikolamilosevic86.nikolamilosevic861&color=00cf00" alt="visitors" />
+</p>
 
-![visitors](https://vbr.nathanchung.dev/badge?page_id=nikolamilosevic86.nikolamilosevic861&color=00cf00)
+## 🛠️ Tech Stack
 
+### Languages
 
-# Tech Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
-
-  ## Languages
-   ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-    ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-    ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-    ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-    ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-    ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-    ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-   ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-
-## Databases
+### Databases
 
 ![Arango DB](https://img.shields.io/badge/ArangoDB-DDE072?style=for-the-badge&logo=arangodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
- 
 
-   ## IDE
+### IDE
 
-  ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
-  ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-  ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-  ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-  ![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important)
+![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important)
 
-  ## Frameworks
-  ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-  ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-    ![OpenAI](https://img.shields.io/badge/openai-%2320232a.svg?style=for-the-badge&logo=openai&logoColor=%2361DAFB)
-    ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-    ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-    ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-    ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-    ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+### Frameworks
 
-## Cloud
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![OpenAI](https://img.shields.io/badge/openai-%2320232a.svg?style=for-the-badge&logo=openai&logoColor=%2361DAFB)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+
+### Cloud
+
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
