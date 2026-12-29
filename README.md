@@ -42,8 +42,24 @@ Contributed to a number of GitHub projects, including [better-chatbot](https://g
 
 ## 📚 My publications
 
-- Complete list of publications on [Google Scholar](https://scholar.google.com/citations?user=VvZWeIsAAAAJ&hl=en)
-- Articles on [Medium](https://datawarrior.medium.com/)
+Complete list of publications on [Google Scholar](https://scholar.google.com/citations?user=VvZWeIsAAAAJ&hl=en). You can also read my articles on [Medium](https://datawarrior.medium.com/).
+
+### ⭐ Selected publications
+
+Top 10 most cited papers according to Google Scholar (as of December 2026):
+
+| # | Paper | Venue | Year | Citations |
+|:-:|-------|-------|:----:|:---------:|
+| 1 | [**Machine learning aided Android malware classification**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:hFOr9nPyWt4C)<br><sub>N Milosevic, A Dehghantanha, KKR Choo</sub> | Computers & Electrical Engineering 61 | 2017 | 481 |
+| 2 | [**Equity forecast: Predicting long term stock price movement using machine learning**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:ULOm3_A8WrAC)<br><sub>N Milosevic</sub> | arXiv | 2016 | 119 |
+| 3 | [**A framework for information extraction from tables in biomedical literature**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:j3f4tGmQtD8C)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Journal of Document Analysis and Recognition (IJDAR) | 2019 | 98 |
+| 4 | [**De-identification of clinical free text using natural language processing: A systematic review of current approaches**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:ldfaerwXgEUC)<br><sub>A Kovačević, B Bašaragin, N Milošević, G Nenadić</sub> | Artificial intelligence in medicine 151, 102845 | 2024 | 96 |
+| 5 | [**History of Malware**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:0EnyYjriUFMC)<br><sub>N Milosevic</sub> | Digital forensics magazine 1 (16) | 2013 | 78 |
+| 6 | [**Comparison of biomedical relationship extraction methods and models for knowledge graph creation**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:GnPB-g6toBAC)<br><sub>N Milosevic, W Thielemann</sub> | Journal of Web Semantics | 2022 | 70 |
+| 7 | [**Multilingual transformer and bertopic for short text topic modeling: The case of serbian**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:M05iB0D1s5AC)<br><sub>D Medvecki, B Bašaragin, A Ljajić, N Milošević</sub> | Conference on Information Technology and its Applications | 2023 | 57 |
+| 8 | [**From Zero to Hero: Harnessing Transformers for Biomedical Named Entity Recognition in Zero- and Few-shot Contexts**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:35N4QoGY0k4C)<br><sub>M Košprdić, N Prodanović, A Ljajić, B Bašaragin, N Milošević</sub> | Artificial Intelligence in Medicine 256 (102970) | 2024 | 44 |
+| 9 | [**Stemmer for Serbian language**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:kNdYIx-mwKoC)<br><sub>N Milosevic</sub> | — | 2012 | 32 |
+| 10 | [**Disentangling the structure of tables in scientific literature**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:QIV2ME_5wuYC)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Conference on Applications of Natural Language to Information … | 2016 | 29 |
 
 ## 🌐 Social networks
 
