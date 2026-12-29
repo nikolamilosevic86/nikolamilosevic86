@@ -46,20 +46,20 @@ Complete list of publications on [Google Scholar](https://scholar.google.com/cit
 
 ### ⭐ Selected publications
 
-Top 10 most cited papers according to Google Scholar (as of December 2026):
+Top 10 most cited papers according to Google Scholar (as of December 2026). Each title links to the publisher's page (via DOI) or to the arXiv version:
 
 | # | Paper | Venue | Year | Citations |
 |:-:|-------|-------|:----:|:---------:|
-| 1 | [**Machine learning aided Android malware classification**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:hFOr9nPyWt4C)<br><sub>N Milosevic, A Dehghantanha, KKR Choo</sub> | Computers & Electrical Engineering 61 | 2017 | 481 |
-| 2 | [**Equity forecast: Predicting long term stock price movement using machine learning**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:ULOm3_A8WrAC)<br><sub>N Milosevic</sub> | arXiv | 2016 | 119 |
-| 3 | [**A framework for information extraction from tables in biomedical literature**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:j3f4tGmQtD8C)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Journal of Document Analysis and Recognition (IJDAR) | 2019 | 98 |
-| 4 | [**De-identification of clinical free text using natural language processing: A systematic review of current approaches**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:ldfaerwXgEUC)<br><sub>A Kovačević, B Bašaragin, N Milošević, G Nenadić</sub> | Artificial intelligence in medicine 151, 102845 | 2024 | 96 |
-| 5 | [**History of Malware**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:0EnyYjriUFMC)<br><sub>N Milosevic</sub> | Digital forensics magazine 1 (16) | 2013 | 78 |
-| 6 | [**Comparison of biomedical relationship extraction methods and models for knowledge graph creation**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:GnPB-g6toBAC)<br><sub>N Milosevic, W Thielemann</sub> | Journal of Web Semantics | 2022 | 70 |
-| 7 | [**Multilingual transformer and bertopic for short text topic modeling: The case of serbian**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:M05iB0D1s5AC)<br><sub>D Medvecki, B Bašaragin, A Ljajić, N Milošević</sub> | Conference on Information Technology and its Applications | 2023 | 57 |
-| 8 | [**From Zero to Hero: Harnessing Transformers for Biomedical Named Entity Recognition in Zero- and Few-shot Contexts**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:35N4QoGY0k4C)<br><sub>M Košprdić, N Prodanović, A Ljajić, B Bašaragin, N Milošević</sub> | Artificial Intelligence in Medicine 256 (102970) | 2024 | 44 |
-| 9 | [**Stemmer for Serbian language**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:kNdYIx-mwKoC)<br><sub>N Milosevic</sub> | — | 2012 | 32 |
-| 10 | [**Disentangling the structure of tables in scientific literature**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VvZWeIsAAAAJ&pagesize=100&citation_for_view=VvZWeIsAAAAJ:QIV2ME_5wuYC)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Conference on Applications of Natural Language to Information … | 2016 | 29 |
+| 1 | [**Machine learning aided Android malware classification**](https://doi.org/10.1016/j.compeleceng.2017.02.013)<br><sub>N Milosevic, A Dehghantanha, KKR Choo</sub> | Computers & Electrical Engineering 61 | 2017 | 481 |
+| 2 | [**Equity forecast: Predicting long term stock price movement using machine learning**](https://arxiv.org/abs/1603.00751)<br><sub>N Milosevic</sub> | arXiv | 2016 | 119 |
+| 3 | [**A framework for information extraction from tables in biomedical literature**](https://doi.org/10.1007/s10032-019-00317-0)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Journal of Document Analysis and Recognition (IJDAR) | 2019 | 98 |
+| 4 | [**De-identification of clinical free text using natural language processing: A systematic review of current approaches**](https://doi.org/10.1016/j.artmed.2024.102845)<br><sub>A Kovačević, B Bašaragin, N Milošević, G Nenadić</sub> | Artificial intelligence in medicine 151, 102845 | 2024 | 96 |
+| 5 | [**History of Malware**](https://arxiv.org/abs/1302.5392)<br><sub>N Milosevic</sub> | Digital Forensics Magazine 1 (16) | 2013 | 78 |
+| 6 | [**Comparison of biomedical relationship extraction methods and models for knowledge graph creation**](https://doi.org/10.1016/j.websem.2022.100756)<br><sub>N Milosevic, W Thielemann</sub> | Journal of Web Semantics | 2022 | 70 |
+| 7 | [**Multilingual transformer and bertopic for short text topic modeling: The case of serbian**](https://doi.org/10.1007/978-3-031-50755-7_16)<br><sub>D Medvecki, B Bašaragin, A Ljajić, N Milošević</sub> | ICIST 2023, Disruptive Information Technologies for a Smart Society (Springer) | 2023 | 57 |
+| 8 | [**From Zero to Hero: Harnessing Transformers for Biomedical Named Entity Recognition in Zero- and Few-shot Contexts**](https://doi.org/10.1016/j.artmed.2024.102970)<br><sub>M Košprdić, N Prodanović, A Ljajić, B Bašaragin, N Milošević</sub> | Artificial Intelligence in Medicine 256 (102970) | 2024 | 44 |
+| 9 | [**Stemmer for Serbian language**](https://arxiv.org/abs/1209.4471)<br><sub>N Milosevic</sub> | — | 2012 | 32 |
+| 10 | [**Disentangling the structure of tables in scientific literature**](https://doi.org/10.1007/978-3-319-41754-7_14)<br><sub>N Milosevic, C Gregson, R Hernandez, G Nenadic</sub> | International Conference on Applications of Natural Language to Information … | 2016 | 29 |
 
 ## 🌐 Social networks
 
